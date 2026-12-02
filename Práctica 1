@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mi primera página web</title>
+</head>
+<body>
+<h1>Mi primera página web</h1>
+<h2>Sobre mí</h2>
+<p>Viva el betis.</p>
+<h2>Mis estudios</h2>
+<p>Estoy estudiando ASIR.</p>
+<h3>Mis objetivos</h3>
+<p>Aprender HTML.</p>
+</body>
+</html>

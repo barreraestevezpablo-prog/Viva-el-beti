@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Portal de recursos ASIR</title>
+</head>
+<body>
+
+    <h1>Portal de recursos ASIR</h1>
+    <p>Recursos de informática, redes y seguridad.</p>
+
+    <h2>Sistemas</h2>
+    <img src="sistemas.jpg" alt="Sistemas" width="150">
+    <p>Información sobre sistemas operativos.</p>
+    <a href="https://www.windows.org/">Windows</a>
+
+    <h2>Redes</h2>
+    <img src="redes.jpg" alt="Redes" width="150">
+    <p>Aprende sobre redes informáticas.</p>
+    <a href="https://www.cisco.com/">Cisco</a>
+
+    <h2>Seguridad</h2>
+    <p>Protección de equipos y datos.</p>
+    <a href="https://www.incibe.es/">INCIBE</a>
+
+    <h2>SVG</h2>
+    <svg width="50" height="50" viewBox="0 0 100 100">
+        <path d="M50 85 L10 45 A20 20 0 0 1 50 25 A20 20 0 0 1 90 45 Z" fill="red"/>
+    </svg>
+
+    <h2>Vídeo</h2>
+    <iframe width="300" height="200"
+        src="video.html"
+        title="Vídeo de informática">
+    </iframe>
+
+</body>
+</html>

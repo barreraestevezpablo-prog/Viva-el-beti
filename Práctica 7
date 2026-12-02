@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi tienda informática</title>
+</head>
+<body>
+
+    <h1>PC Informática</h1>
+    <p>Bienvenidos a nuestra tienda.</p>
+
+    <h2>Servicios</h2>
+    <ul>
+        <li>Reparación de ordenadores</li>
+        <li>Venta de ordenadores</li>
+        <li>Instalación de programas</li>
+    </ul>
+
+    <h2>Productos</h2>
+    <ol>
+        <li>Teclados</li>
+        <li>Ratones</li>
+        <li>Monitores</li>
+    </ol>
+
+    <h2>Imagen</h2>
+    <img src="ordenador.jpg" width="250"
+         alt="Ordenador">
+
+    <h2>Enlaces</h2>
+    <a href="https://www.google.com">Google</a>
+
+    <h2>Vídeo</h2>
+    <iframe width="300" height="200"
+        src="https://www.youtube.com/embed/UB1O30fR-EE">
+    </iframe>
+
+    <h2>Contacto</h2>
+    <p>Email: tienda@gmail.com</p>
+
+    <svg width="100" height="50">
+        <rect width="100" height="50" fill="blue"/>
+    </svg>
+
+</body>
+</html>

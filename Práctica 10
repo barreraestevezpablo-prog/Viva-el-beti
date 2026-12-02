@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Inventario ASIR</title>
+</head>
+<body>
+
+<h1>Inventario ASIR</h1>
+
+<table>
+<caption>Equipos del aula</caption>
+<thead>
+<tr>
+<th>Equipo</th>
+<th>Marca</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PC1</td>
+<td>HP</td>
+</tr>
+<tr>
+<td>PC2</td>
+<td>Dell</td>
+</tr>
+</tbody>
+<tfoot>
+<tr>
+<td colspan="2">Total: 2 equipos</td>
+</tr>
+</tfoot>
+</table>
+
+<h2>Registrar equipo</h2>
+
+<form>
+    <label for="equipo">Equipo:</label>
+    <input id="equipo" type="text" required>
+    <br><br>
+    <label for="marca">Marca:</label>
+    <input id="marca" type="text" required>
+
+    <button>Enviar</button>
+</form>
+
+</body>
+</html>

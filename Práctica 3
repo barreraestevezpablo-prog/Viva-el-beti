@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Catálogo informático</title>
+</head>
+<body>
+
+    <h1>Catálogo informático</h1>
+
+    <h2>Router</h2>
+    <img src="router.jpg" alt="Router" width="150">
+    <p>Conecta redes a Internet.</p>
+
+    <h2>Switch</h2>
+    <img src="switch.jpg" alt="Switch" width="150">
+    <p>Conecta varios equipos.</p>
+
+    <h2>Servidor</h2>
+    <img src="servidor.jpg" alt="Servidor" width="150">
+    <p>Almacena y comparte información.</p>
+
+    <h2>NAS</h2>
+    <img src="nas.jpg" alt="NAS" width="150">
+    <p>Almacena archivos en red.</p>
+
+    <h2>Punto de acceso</h2>
+    <img src="wifi.jpg" alt="Punto de acceso" width="150">
+    <p>Proporciona conexión Wi-Fi.</p>
+
+    <a href="https://www.google.com/">Más información</a>
+
+</body>
+</html>
